@@ -137,7 +137,3 @@ chmod +x "$INSTALLER_PATH"
 $SUDO bash "$INSTALLER_PATH"
 
 rm -rf "$WORK_DIR"
-
-if [ -x /opt/openvideowall/scripts/show-ip-banner.sh ]; then
-    bash /opt/openvideowall/scripts/show-ip-banner.sh
-fi
